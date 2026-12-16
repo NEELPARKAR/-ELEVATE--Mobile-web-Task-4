@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse GameDock games by genre.">
+  <title>Genres | GameDock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="GameDock home">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#66c0f4"/>
+              <stop offset="1" stop-color="#2a75bb"/>
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+          <path d="M12 9l12 7-12 7z" fill="#0e1722"/>
+        </svg>
+        <span>GameDock</span>
+      </a>
+
+      <!-- CSS-only mobile menu: checkbox + label -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+      <label for="menu-toggle" class="hamburger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="store.html">Store</a></li>
+          <li><a href="genres.html" aria-current="page">Genres</a></li>
+          <li><a href="index.html#why">Why GameDock</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn-outline" href="install.html">Install App</a>
+          <a class="btn btn-ghost" href="login.html">Login</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Genres</p>
+        <h1>Browse by Genre</h1>
+        <p class="lead">Pick a style of play and jump straight to the games that fit.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="genre-list">
+      <div class="container">
+        <h2 id="genre-list" class="visually-hidden">All genres</h2>
+        <div class="genre-grid">
+          <a class="genre-tile" href="store.html#g-action">
+            <img src="images/echoes-of-ember.svg" alt="" width="640" height="360" loading="lazy">
+            <span class="genre-info">
+              <strong>Action</strong>
+              <span>Fast fights, tight reflexes and big set pieces.</span>
+              <em>2 games &rarr;</em>
+            </span>
+          </a>
+          <a class="genre-tile" href="store.html#g-adventure">
+            <img src="images/hollow-peaks.svg" alt="" width="640" height="360" loading="lazy">
+            <span class="genre-info">
+              <strong>Adventure</strong>
+              <span>Explore wild places and uncover what is hidden.</span>
+              <em>2 games &rarr;</em>
+            </span>
+          </a>
+          <a class="genre-tile" href="store.html#g-rpg">
+            <img src="images/dungeon-lanterns.svg" alt="" width="640" height="360" loading="lazy">
+            <span class="genre-info">
+              <strong>RPG</strong>
+              <span>Build a hero, grow stronger, shape the story.</span>
+              <em>3 games &rarr;</em>
+            </span>
+          </a>
+          <a class="genre-tile" href="store.html#g-strategy">
+            <img src="images/star-forge.svg" alt="" width="640" height="360" loading="lazy">
+            <span class="genre-info">
+              <strong>Strategy</strong>
+              <span>Plan ahead, outthink rivals, win on the map.</span>
+              <em>2 games &rarr;</em>
+            </span>
+          </a>
+          <a class="genre-tile" href="store.html#g-racing">
+            <img src="images/neon-drift.svg" alt="" width="640" height="360" loading="lazy">
+            <span class="genre-info">
+              <strong>Racing</strong>
+              <span>Speed, drift and chase the perfect lap.</span>
+              <em>2 games &rarr;</em>
+            </span>
+          </a>
+          <a class="genre-tile" href="store.html#g-indie">
+            <img src="images/pixel-kingdoms.svg" alt="" width="640" height="360" loading="lazy">
+            <span class="genre-info">
+              <strong>Indie</strong>
+              <span>Small teams with big, bold ideas.</span>
+              <em>3 games &rarr;</em>
+            </span>
+          </a>
+          <a class="genre-tile" href="store.html#g-simulation">
+            <img src="images/cloud-garden.svg" alt="" width="640" height="360" loading="lazy">
+            <span class="genre-info">
+              <strong>Simulation</strong>
+              <span>Build, manage and settle into a calm routine.</span>
+              <em>2 games &rarr;</em>
+            </span>
+          </a>
+          <a class="genre-tile" href="store.html#g-sports">
+            <img src="images/pitch-perfect-fc.svg" alt="" width="640" height="360" loading="lazy">
+            <span class="genre-info">
+              <strong>Sports</strong>
+              <span>Head-to-head matches, on and off the pitch.</span>
+              <em>2 games &rarr;</em>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer" id="support">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="GameDock home"><span>GameDock</span></a>
+        <p>Your home for great PC games. Game titles on this site are fictional and used for demonstration only.</p>
+      </div>
+      <div>
+        <h3>Store</h3>
+        <ul>
+          <li><a href="store.html">All games</a></li>
+          <li><a href="genres.html">Genres</a></li>
+          <li><a href="index.html#why">Features</a></li>
+          <li><a href="install.html">Install the app</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <ul>
+          <li><a href="support.html#help">Help centre</a></li>
+          <li><a href="support.html#refunds">Refund policy</a></li>
+          <li><a href="support.html#contact">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <ul class="social">
+          <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a></li>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 GameDock. All rights reserved.</p>
+      <p>Built with HTML5 &amp; CSS3 for the ELEVATE Labs Web Development Internship.</p>
+    </div>
+  </footer>
+</body>
+</html>

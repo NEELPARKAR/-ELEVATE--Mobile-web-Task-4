@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Help centre, refund policy and contact form for GameDock.">
+  <title>Support | GameDock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="GameDock home">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#66c0f4"/>
+              <stop offset="1" stop-color="#2a75bb"/>
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+          <path d="M12 9l12 7-12 7z" fill="#0e1722"/>
+        </svg>
+        <span>GameDock</span>
+      </a>
+
+      <!-- CSS-only mobile menu: checkbox + label -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+      <label for="menu-toggle" class="hamburger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="store.html">Store</a></li>
+          <li><a href="genres.html">Genres</a></li>
+          <li><a href="index.html#why">Why GameDock</a></li>
+          <li><a href="support.html" aria-current="page">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn-outline" href="install.html">Install App</a>
+          <a class="btn btn-ghost" href="login.html">Login</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Support</p>
+        <h1>How can we help?</h1>
+        <p class="lead">Find answers, read the refund policy or send us a message. We reply within one working day.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Support topics">
+      <div class="container">
+        <div class="support-links">
+          <a class="support-card" href="#help"><strong>Help centre</strong><span>Answers to common questions</span></a>
+          <a class="support-card" href="#refunds"><strong>Refund policy</strong><span>When and how you can get your money back</span></a>
+          <a class="support-card" href="#contact"><strong>Contact us</strong><span>Talk to a real person</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band" id="help" aria-labelledby="help-title">
+      <div class="container narrow">
+        <div class="section-head"><h2 id="help-title">Help centre</h2></div>
+        <div class="faq">
+          <details>
+            <summary>How do I download a game I bought?</summary>
+            <p>Open the GameDock app, go to your Library and press Install next to the game. Downloads resume automatically if your connection drops.</p>
+          </details>
+          <details>
+            <summary>Can I play on more than one computer?</summary>
+            <p>Yes. Sign in to the app on any computer and your library, friends and cloud saves come with you.</p>
+          </details>
+          <details>
+            <summary>A game will not start. What should I try first?</summary>
+            <p>Restart the app, then use Verify files from the game's settings menu. If it still fails, update your graphics drivers and contact us with the error message.</p>
+          </details>
+          <details>
+            <summary>How do I reset my password?</summary>
+            <p>Choose Login, then Forgot password, and enter your email. We will send a reset link that works for one hour.</p>
+          </details>
+          <details>
+            <summary>Which payment methods do you accept?</summary>
+            <p>UPI, major credit and debit cards, net banking and GameDock gift cards.</p>
+          </details>
+          <details>
+            <summary>Do you have a family sharing option?</summary>
+            <p>Family sharing lets up to five people borrow each other's games. You can switch it on from Settings in the app.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="refunds" aria-labelledby="refund-title">
+      <div class="container narrow">
+        <div class="section-head"><h2 id="refund-title">Refund policy</h2></div>
+        <ul class="check-list">
+          <li>You can request a refund within <strong>14 days</strong> of buying a game.</li>
+          <li>The game must have been played for <strong>less than 2 hours</strong>.</li>
+          <li>Refunds go back to your original payment method in 3 to 5 working days.</li>
+          <li>Gift cards and bundle discounts are refunded as GameDock credit.</li>
+        </ul>
+        <p class="fine">Not sure if you qualify? Send us a message below and we will take a look.</p>
+      </div>
+    </section>
+
+    <section class="section band" id="contact" aria-labelledby="contact-title">
+      <div class="container narrow">
+        <div class="section-head"><h2 id="contact-title">Contact us</h2></div>
+        <!-- Opens the visitor's email app, so it works without a server -->
+        <form class="form" action="mailto:support@gamedock.example" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="c-name">Your name</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="c-email">Email address</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="c-topic">Topic</label>
+            <select id="c-topic" name="topic">
+              <option>Technical problem</option>
+              <option>Payment or refund</option>
+              <option>Account help</option>
+              <option>Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-msg">Message</label>
+            <textarea id="c-msg" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn btn-green btn-lg" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer" id="support">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="GameDock home"><span>GameDock</span></a>
+        <p>Your home for great PC games. Game titles on this site are fictional and used for demonstration only.</p>
+      </div>
+      <div>
+        <h3>Store</h3>
+        <ul>
+          <li><a href="store.html">All games</a></li>
+          <li><a href="genres.html">Genres</a></li>
+          <li><a href="index.html#why">Features</a></li>
+          <li><a href="install.html">Install the app</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <ul>
+          <li><a href="support.html#help">Help centre</a></li>
+          <li><a href="support.html#refunds">Refund policy</a></li>
+          <li><a href="support.html#contact">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <ul class="social">
+          <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a></li>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 GameDock. All rights reserved.</p>
+      <p>Built with HTML5 &amp; CSS3 for the ELEVATE Labs Web Development Internship.</p>
+    </div>
+  </footer>
+</body>
+</html>

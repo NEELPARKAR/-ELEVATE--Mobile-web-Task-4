@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GameDock is a responsive game store landing page built with HTML5 and CSS3.">
+  <title>GameDock | Discover Your Next Favourite Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="GameDock home">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#66c0f4"/>
+              <stop offset="1" stop-color="#2a75bb"/>
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+          <path d="M12 9l12 7-12 7z" fill="#0e1722"/>
+        </svg>
+        <span>GameDock</span>
+      </a>
+
+      <!-- CSS-only mobile menu: checkbox + label -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+      <label for="menu-toggle" class="hamburger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="store.html">Store</a></li>
+          <li><a href="genres.html">Genres</a></li>
+          <li><a href="index.html#why">Why GameDock</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn-outline" href="install.html">Install App</a>
+          <a class="btn btn-ghost" href="login.html">Login</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Winter Sale &middot; Up to 75% off</p>
+          <h1>Discover your next favourite game</h1>
+          <p class="lead">Browse thousands of PC games, grab the best deals, and play with friends. Everything you need lives in one fast, friendly dock.</p>
+          <div class="hero-cta">
+            <a class="btn btn-green btn-lg" href="store.html">Browse the Store</a>
+            <a class="btn btn-outline btn-lg" href="#why">See How It Works</a>
+          </div>
+          <ul class="hero-stats" aria-label="GameDock in numbers">
+            <li><strong>10,000+</strong><span>Games</span></li>
+            <li><strong>5M+</strong><span>Players</span></li>
+            <li><strong>24/7</strong><span>Support</span></li>
+          </ul>
+        </div>
+
+        <article class="featured-card" aria-label="Featured game: Neon Drift">
+          <div class="featured-art">
+            <img class="art-img" src="images/neon-drift.svg" alt="Neon Drift: a neon sports car driving toward a glowing sunset" width="640" height="360">
+            <span class="badge">Featured</span>
+            <h2>Neon Drift</h2>
+            <p>Racing &middot; Arcade</p>
+          </div>
+          <div class="featured-buy">
+            <span class="discount">-60%</span>
+            <div class="price"><s>&#8377;1,199</s><strong>&#8377;479</strong></div>
+            <a class="btn btn-green btn-sm" href="games/neon-drift.html">View deal</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Special offers (CSS Grid) ===== -->
+    <section class="section" id="offers" aria-labelledby="offers-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="offers-title">Special Offers</h2>
+          <a class="more" href="store.html">See all games &rarr;</a>
+        </div>
+        <div class="offers-grid">
+          <article class="game-card is-strategy">
+            <div class="cover"><img src="images/star-forge.svg" alt="Cover art for Star Forge" width="640" height="360" loading="lazy"></div>
+            <div class="card-body">
+              <h3><a href="games/star-forge.html">Star Forge</a></h3>
+              <p class="meta">Strategy &middot; Sci-Fi</p>
+              <div class="buy"><span class="discount">-40%</span><div class="price"><s>&#8377;1,499</s><strong>&#8377;899</strong></div></div>
+            </div>
+          </article>
+          <article class="game-card is-adventure">
+            <div class="cover"><img src="images/hollow-peaks.svg" alt="Cover art for Hollow Peaks" width="640" height="360" loading="lazy"></div>
+            <div class="card-body">
+              <h3><a href="games/hollow-peaks.html">Hollow Peaks</a></h3>
+              <p class="meta">Adventure &middot; Survival</p>
+              <div class="buy"><span class="discount">-50%</span><div class="price"><s>&#8377;999</s><strong>&#8377;499</strong></div></div>
+            </div>
+          </article>
+          <article class="game-card is-rpg is-indie">
+            <div class="cover"><img src="images/pixel-kingdoms.svg" alt="Cover art for Pixel Kingdoms" width="640" height="360" loading="lazy"></div>
+            <div class="card-body">
+              <h3><a href="games/pixel-kingdoms.html">Pixel Kingdoms</a></h3>
+              <p class="meta">RPG &middot; Indie</p>
+              <div class="buy"><span class="discount">-30%</span><div class="price"><s>&#8377;699</s><strong>&#8377;489</strong></div></div>
+            </div>
+          </article>
+          <article class="game-card is-action is-rpg">
+            <div class="cover"><img src="images/echoes-of-ember.svg" alt="Cover art for Echoes of Ember" width="640" height="360" loading="lazy"></div>
+            <div class="card-body">
+              <h3><a href="games/echoes-of-ember.html">Echoes of Ember</a></h3>
+              <p class="meta">Action &middot; RPG</p>
+              <div class="buy"><span class="discount">-65%</span><div class="price"><s>&#8377;1,999</s><strong>&#8377;699</strong></div></div>
+            </div>
+          </article>
+          <article class="game-card is-racing is-sports">
+            <div class="cover"><img src="images/turbo-rally-x.svg" alt="Cover art for Turbo Rally X" width="640" height="360" loading="lazy"></div>
+            <div class="card-body">
+              <h3><a href="games/turbo-rally-x.html">Turbo Rally X</a></h3>
+              <p class="meta">Racing &middot; Sports</p>
+              <div class="buy"><span class="discount">-25%</span><div class="price"><s>&#8377;799</s><strong>&#8377;599</strong></div></div>
+            </div>
+          </article>
+          <article class="game-card is-simulation">
+            <div class="cover"><img src="images/cloud-garden.svg" alt="Cover art for Cloud Garden" width="640" height="360" loading="lazy"></div>
+            <div class="card-body">
+              <h3><a href="games/cloud-garden.html">Cloud Garden</a></h3>
+              <p class="meta">Simulation &middot; Relaxing</p>
+              <div class="buy"><span class="discount">-20%</span><div class="price"><s>&#8377;499</s><strong>&#8377;399</strong></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Genres (Flexbox) ===== -->
+    <section class="section band" id="genres" aria-labelledby="genres-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="genres-title">Browse by Genre</h2>
+          <a class="more" href="genres.html">All genres &rarr;</a>
+        </div>
+        <ul class="chips">
+          <li><a class="chip" href="store.html#g-action">Action</a></li>
+          <li><a class="chip" href="store.html#g-adventure">Adventure</a></li>
+          <li><a class="chip" href="store.html#g-rpg">RPG</a></li>
+          <li><a class="chip" href="store.html#g-strategy">Strategy</a></li>
+          <li><a class="chip" href="store.html#g-racing">Racing</a></li>
+          <li><a class="chip" href="store.html#g-indie">Indie</a></li>
+          <li><a class="chip" href="store.html#g-simulation">Simulation</a></li>
+          <li><a class="chip" href="store.html#g-sports">Sports</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Why GameDock ===== -->
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="why-title">Why GameDock?</h2>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
+            <h3>Instant downloads</h3>
+            <p>Buy once and start playing in minutes, with fast servers and automatic updates.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 010-8 5 5 0 019.6-1A4.5 4.5 0 0117 18H7z"/></svg>
+            <h3>Cloud saves</h3>
+            <p>Your progress follows you. Pick up on any computer exactly where you left off.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.5 0 4.5 2 4.5 5"/></svg>
+            <h3>Play with friends</h3>
+            <p>Chat, invite and join games together with built-in friends lists and voice chat.</p>
+          </article>
+        </div>
+        <p class="why-cta"><a class="btn btn-green" href="install.html">Get the GameDock app</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer" id="support">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="GameDock home"><span>GameDock</span></a>
+        <p>Your home for great PC games. Game titles on this site are fictional and used for demonstration only.</p>
+      </div>
+      <div>
+        <h3>Store</h3>
+        <ul>
+          <li><a href="store.html">All games</a></li>
+          <li><a href="genres.html">Genres</a></li>
+          <li><a href="index.html#why">Features</a></li>
+          <li><a href="install.html">Install the app</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <ul>
+          <li><a href="support.html#help">Help centre</a></li>
+          <li><a href="support.html#refunds">Refund policy</a></li>
+          <li><a href="support.html#contact">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <ul class="social">
+          <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a></li>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 GameDock. All rights reserved.</p>
+      <p>Built with HTML5 &amp; CSS3 for the ELEVATE Labs Web Development Internship.</p>
+    </div>
+  </footer>
+</body>
+</html>

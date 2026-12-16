@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login or create your GameDock account.">
+  <title>Login | GameDock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="GameDock home">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#66c0f4"/>
+              <stop offset="1" stop-color="#2a75bb"/>
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+          <path d="M12 9l12 7-12 7z" fill="#0e1722"/>
+        </svg>
+        <span>GameDock</span>
+      </a>
+
+      <!-- CSS-only mobile menu: checkbox + label -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu">
+      <label for="menu-toggle" class="hamburger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="store.html">Store</a></li>
+          <li><a href="genres.html">Genres</a></li>
+          <li><a href="index.html#why">Why GameDock</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn btn-outline" href="install.html">Install App</a>
+          <a class="btn btn-ghost" href="login.html">Login</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section auth" aria-labelledby="auth-title">
+      <span class="anchor" id="signin-top"></span>
+      <div class="container auth-wrap">
+        <div class="auth-intro">
+          <h1 id="auth-title">Welcome to GameDock</h1>
+          <p class="lead">Sign in to see your library, friends and cloud saves.</p>
+          <ul class="check-list">
+            <li>Keep your games in one place</li>
+            <li>Save your progress in the cloud</li>
+            <li>Get deals before everyone else</li>
+          </ul>
+        </div>
+
+        <div class="auth-card">
+          <div class="auth-tabs" role="navigation" aria-label="Account">
+            <a href="#login" class="tab-login">Login</a>
+            <a href="#signup" class="tab-signup">Create account</a>
+          </div>
+
+          <!-- Demo only: there is no server, so the forms go to a confirmation page and no password is sent. -->
+          <form class="form auth-panel" id="login" action="thanks.html#signin" method="get">
+            <div class="field">
+              <label for="l-email">Email address</label>
+              <input id="l-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="l-pass">Password</label>
+              <input id="l-pass" type="password" autocomplete="current-password" minlength="6" required>
+            </div>
+            <button class="btn btn-green btn-lg" type="submit">Login</button>
+            <p class="fine">New here? <a class="more" href="#signup">Create an account</a></p>
+          </form>
+
+          <form class="form auth-panel" id="signup" action="thanks.html#signup" method="get">
+            <div class="field">
+              <label for="s-name">Display name</label>
+              <input id="s-name" name="name" type="text" autocomplete="nickname" required>
+            </div>
+            <div class="field">
+              <label for="s-email">Email address</label>
+              <input id="s-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="s-pass">Password (at least 8 characters)</label>
+              <input id="s-pass" type="password" autocomplete="new-password" minlength="8" required>
+            </div>
+            <label class="check"><input type="checkbox" required> I agree to the terms of use</label>
+            <button class="btn btn-green btn-lg" type="submit">Create account</button>
+            <p class="fine">Already have an account? <a class="more" href="#login">Login</a></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer" id="support">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="GameDock home"><span>GameDock</span></a>
+        <p>Your home for great PC games. Game titles on this site are fictional and used for demonstration only.</p>
+      </div>
+      <div>
+        <h3>Store</h3>
+        <ul>
+          <li><a href="store.html">All games</a></li>
+          <li><a href="genres.html">Genres</a></li>
+          <li><a href="index.html#why">Features</a></li>
+          <li><a href="install.html">Install the app</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <ul>
+          <li><a href="support.html#help">Help centre</a></li>
+          <li><a href="support.html#refunds">Refund policy</a></li>
+          <li><a href="support.html#contact">Contact us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <ul class="social">
+          <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://discord.com" target="_blank" rel="noopener noreferrer">Discord</a></li>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 GameDock. All rights reserved.</p>
+      <p>Built with HTML5 &amp; CSS3 for the ELEVATE Labs Web Development Internship.</p>
+    </div>
+  </footer>
+</body>
+</html>
